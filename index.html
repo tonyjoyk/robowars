@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robo Wars - Line Runner</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas" width="900" height="300" aria-label="Robot runner game"></canvas>
+    <div id="hud">
+      <div id="score">0</div>
+    </div>
+    <div id="overlay" class="visible">
+      <div class="panel">
+        <h1>Robo Wars</h1>
+        <p>Robots approach along a line. Stay alive.</p>
+        <ul>
+          <li>Hold <strong>Space</strong> to float upward (mid-air OK)</li>
+          <li>Hold <strong>Arrow Down</strong> to duck</li>
+          <li>Press <strong>R</strong> to restart after game over</li>
+        </ul>
+        <button id="start-btn" type="button">Start</button>
+      </div>
+    </div>
+    <div id="gameover" class="hidden">
+      <div class="panel">
+        <h2>Game Over</h2>
+        <p id="final-score"></p>
+        <button id="restart-btn" type="button">Restart (R)</button>
+      </div>
+    </div>
+  </div>
+  <script src="./game.js"></script>
+</body>
+</html>
+
+
